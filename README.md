@@ -61,7 +61,7 @@ Proje tamamen **ücretsiz ve istemci taraflıdır**; harici bir API anahtarı, b
 
 <img src="docs/ekran-1-insa-simulasyonu.png" alt="Sovereign Builder 3B şantiye, kesme taş kemer ve vinç görünümü" width="100%" />
 
-*Kesme taş kemerler, ahşap kirişler, kule vinç, ekskavatör ve canlı şantiye telemetrisi.*
+*Kesme taş kemerler, ahşap kirişler, kule vinç ve ekskavatör ile tamamlanmış portfolyo karesi.*
 
 <br />
 
